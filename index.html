@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>CRE Desk</title>
+<style>html{-webkit-text-size-adjust:100%}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}:root{padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a morning rates and headlines sheet for a CRE investment director
+   IDEA the desk's morning run sheet: headlines first, then the cost of money, every number stamped with source and time
+   PICTURE the 10-year, 5-year and SOFR over the last month, drawn large, with the curve shift beside it
+   COLOUR ice ground, ink text, hot pink for the 10-year and anything that needs attention
+   TYPE Space Grotesk for figures and titles, Inter for text
+   LAYOUT laptop: title and status, figure strip, CRE headlines in two columns, chart 2/3 + curve 1/3, then SOFR, gaps, world news. Phone: one column in that order */
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--panel:light-dark(#ffffff,#0b2f3d);--ink:light-dark(#06222e,#e6f4f9);--soft:light-dark(#3f5f6c,#9dbcc8);--rule:light-dark(#b9d9e4,#1d4a5b);--pink:#ff2e7e;--mid:light-dark(#2c6e86,#7cc4dd);--sofr:light-dark(#06222e,#e6f4f9);--off:light-dark(#eef6f9,#08283a);--amber:light-dark(#9a5b00,#ffb54d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(18px,2.4vw,32px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1320px;margin:0 auto}
+h1,h2,h3,.num{font-family:"Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,3.6vw,46px);line-height:1.05;margin:0;font-weight:600}
+h2{font-size:20px;line-height:1.2;margin:0 0 4px;font-weight:600}
+h3{font-size:15px;margin:0;font-weight:600}
+a{color:inherit}
+.top{border-bottom:1px solid var(--rule)}
+.tophead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:end}
+.finding{font-size:clamp(16px,1.6vw,19px);margin:8px 0 0;color:var(--ink)}
+.finding b{color:var(--pink);font-weight:600}
+.meta{font-size:13px;color:var(--soft);text-align:right;line-height:1.6}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--mid);display:inline-block}
+.dot.off{background:transparent;border:1.5px solid var(--soft)}
+.dot.stale{background:var(--amber)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:18px}
+.fig1{background:var(--panel);padding:12px 14px}
+.fig1 .lab{font-size:13px;color:var(--soft)}
+.fig1 .val{font-size:clamp(26px,2.6vw,34px);font-weight:500;line-height:1.1;margin:2px 0;font-variant-numeric:tabular-nums}
+.fig1.lead .val{color:var(--pink)}
+.chg{font-size:13px;color:var(--soft);white-space:nowrap;font-variant-numeric:tabular-nums}
+.chg span{color:var(--ink);font-weight:500}
+.asof{font-size:12px;color:var(--soft);margin-top:2px}
+.sechead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.sechead p{margin:0;font-size:13px;color:var(--soft)}
+.news{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.panel{background:var(--panel);border:1px solid var(--rule);padding:14px 16px}
+.news>.panel:last-child:nth-child(odd){grid-column:1/-1}
+.feedhead{display:flex;justify-content:space-between;gap:8px;align-items:baseline;border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:4px}
+.feedhead small{font-size:12px;color:var(--soft);white-space:nowrap}
+ol.items{list-style:none;margin:0;padding:0}
+ol.items li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:8px 0;border-bottom:1px solid var(--rule)}
+ol.items li:last-child{border-bottom:0}
+ol.items a{text-decoration:none;font-weight:500;line-height:1.35}
+ol.items a:hover{text-decoration:underline;text-decoration-color:var(--pink)}
+ol.items time{font-size:12px;color:var(--soft);white-space:nowrap;padding-top:2px}
+.offrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin-top:12px}
+.off{background:var(--off);border:1px dashed var(--rule);padding:10px 12px;font-size:13px;color:var(--soft)}
+.off b{color:var(--ink);font-weight:600;display:flex;gap:6px;align-items:center}
+.ratesgrid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px}
+.chart{position:relative;min-height:340px}
+.chart>svg{position:absolute;inset:0;width:100%;height:100%}
+.chart.short{min-height:200px}
+svg text{font:13px Inter,system-ui,sans-serif;fill:var(--soft);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+svg text.lbl{font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}
+th,td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap}
+th{font-weight:500;color:var(--soft);font-size:13px}
+th:first-child,td:first-child{text-align:left}
+tr.key td{font-weight:600}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.kv{display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:4px 16px;margin:8px 0 0;font-size:14px}
+.kv dt{color:var(--soft)}
+.kv dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;font-weight:500}
+.gap{border-style:dashed;background:var(--off)}
+.gap p{margin:8px 0 0;font-size:14px}
+.gap .tag{display:inline-block;font-size:12px;border:1px solid var(--soft);color:var(--soft);padding:1px 8px;border-radius:99px;margin-top:6px}
+.src{font-size:12px;color:var(--soft);margin-top:8px}
+.notice{padding:16px;border:1px solid var(--amber);color:var(--ink);background:var(--panel);font-size:14px}
+footer{font-size:13px;color:var(--soft)}
+footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+footer h3{color:var(--ink);margin-bottom:4px}
+footer p{margin:0}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:6px}
+.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px}
+@media(max-width:900px){.ratesgrid,.trio{grid-template-columns:minmax(0,1fr)}footer .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.news{grid-template-columns:minmax(0,1fr)}.tophead{grid-template-columns:minmax(0,1fr)}.meta{text-align:left}.chart{min-height:280px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+</head>
+<body>
+
+
+<header class="band top">
+  <div class="wrap">
+    <div class="tophead">
+      <div>
+        <h1>CRE Desk</h1>
+        <p class="finding" id="finding">Loading rates and headlines…</p>
+      </div>
+      <div class="meta" id="meta">Prototype by Axis Acumen<br><span id="livecount">Connecting to data…</span></div>
+    </div>
+    <div class="figs" id="figs" aria-live="polite"></div>
+  </div>
+</header>
+
+<main>
+  <section class="band" aria-labelledby="h-cre">
+    <div class="wrap">
+      <div class="sechead"><h2 id="h-cre">National CRE headlines</h2><p id="cre-pulled"></p></div>
+      <div class="news" id="cre"></div>
+      <div class="offrow" id="cre-off"></div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-rates" style="padding-top:0">
+    <div class="wrap">
+      <div class="sechead"><h2 id="h-rates">Cost of money</h2><p id="rates-src"></p></div>
+      <div class="ratesgrid">
+        <div class="panel">
+          <div class="feedhead"><h3 id="trend-title">Treasuries and SOFR, last month</h3><small id="trend-asof"></small></div>
+          <div class="chart" id="trend"></div>
+          <div class="legend"><span><i style="background:var(--pink)"></i>10-year Treasury</span><span><i style="background:var(--mid)"></i>5-year Treasury</span><span><i style="background:var(--sofr);height:2px"></i>SOFR overnight</span></div>
+        </div>
+        <div class="panel">
+          <div class="feedhead"><h3 id="curve-title">Treasury curve</h3><small id="curve-asof"></small></div>
+          <div class="chart short" id="curve"></div>
+          <div class="scroll"><table id="tsytable"></table></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0" aria-label="SOFR detail, swaps and indexes">
+    <div class="wrap trio">
+      <div class="panel" id="sofrpanel">
+        <div class="feedhead"><h3>SOFR</h3><small id="sofr-asof"></small></div>
+        <div class="chart short" id="sofrspark" style="min-height:120px"></div>
+        <dl class="kv" id="sofrkv"></dl>
+        <p class="src" id="sofr-src"></p>
+      </div>
+      <div class="panel gap">
+        <div class="feedhead"><h3>SOFR swap rates</h3><small class="chip"><span class="dot off"></span>Not connected</small></div>
+        <p>No swap rates are shown until a licensed source is connected. Nothing on this panel is estimated.</p>
+        <p>Candidates: BlueGamma API (trial, terms to confirm) or ICE Swap Rate through a licensed vendor. Best first step is the swap source the team already uses.</p>
+        <span class="tag">Phase 2</span>
+      </div>
+      <div class="panel gap">
+        <div class="feedhead"><h3>Major index snapshot</h3><small class="chip"><span class="dot off"></span>Not connected</small></div>
+        <p>S&amp;P 500, Dow, Nasdaq and REIT index levels need a market data feed with display rights. Index values are licensed, so none are shown here yet.</p>
+        <p>Candidate: Alpha Vantage ETF proxies (SPY, DIA, QQQ, VNQ), with display terms to confirm.</p>
+        <span class="tag">Phase 1, pending key</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0" aria-labelledby="h-world">
+    <div class="wrap">
+      <div class="sechead"><h2 id="h-world">Markets and world news</h2><p id="world-pulled"></p></div>
+      <div class="news" id="world"></div>
+      <div class="offrow" id="world-off"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="band top" style="border-top:1px solid var(--rule);border-bottom:0">
+  <div class="wrap cols">
+    <div><h3>How the numbers get here</h3><p>Every rate is copied from its official publisher and stamped with that source's own date. Changes in basis points are worked out on this page from those values. No number on this page is written or estimated by AI.</p></div>
+    <div><h3>Freshness</h3><p>Each panel shows when its data was pulled. Anything older than two days is marked for refresh. Panels without a working source say so instead of showing a placeholder.</p></div>
+    <div><h3>Sources</h3><p>U.S. Treasury par yield curve. Federal Reserve Bank of New York SOFR and SOFR Averages. Federal Reserve monetary policy releases. Bisnow, Commercial Observer, The Real Deal and WSJ Markets public feeds; headlines link to the publisher.</p></div>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const safe=u=>typeof u==="string"&&/^https:\/\//.test(u)?u:null;
+const D=s=>new Date(s+(s.length===10?"T12:00:00Z":""));
+const fday=s=>D(s).toLocaleDateString(undefined,{month:"short",day:"numeric",timeZone:"UTC"});
+const ftime=s=>new Date(s).toLocaleString(undefined,{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
+const rel=s=>{const h=(Date.now()-new Date(s))/36e5;return h<1?Math.max(1,Math.round(h*60))+" min ago":h<36?Math.round(h)+" h ago":Math.round(h/24)+" days ago"};
+const stale=s=>(Date.now()-new Date(s))/36e5>48;
+const bp=x=>{const v=Math.round(x*100);return (v>0?"+":v<0?"−":"±")+Math.abs(v)+" bp"};
+const pct=x=>x.toFixed(2)+"%";
+let R=null,N=null;
+
+function status(){
+  const parts=[];let live=0,tot=0;
+  if(R){tot+=2;if(R.treasury&&R.treasury.status==="live")live++;if(R.sofr&&R.sofr.status==="live")live++}
+  if(N){N.feeds.forEach(f=>{tot++;if(f.status==="live")live++})}
+  tot+=2; // swaps, indexes
+  $("livecount").textContent=(R||N)?live+" of "+tot+" sources live":"Connecting to data…";
+}
+
+function renderRates(){
+  if(!R||!R.treasury||!R.sofr)return;
+  const T=R.treasury,S=R.sofr,c=T.cols,rows=T.rows,last=rows[rows.length-1],prev=rows[rows.length-2],first=rows[0];
+  const ix=k=>c.indexOf(k)+1;
+  const s=S.series,sl=s[s.length-1],sp=s[s.length-2];
+  const sm=s.filter(x=>x[0]<=first[0]).pop()||s[0];
+  const i10=ix("10Y"),i2=ix("2Y");
+  const d10=last[i10]-first[i10];
+  $("finding").innerHTML="10-year Treasury at <b>"+esc(pct(last[i10]))+"</b>, "+esc(d10>=0?"up ":"down ")+esc(Math.abs(Math.round(d10*100)))+" bp since "+esc(fday(first[0]))+". SOFR at "+esc(pct(sl[1]))+". 2s10s spread "+esc(Math.round((last[i10]-last[i2])*100))+" bp.";
+  const tile=(lab,v,d1,dm,asof,lead)=>'<div class="fig1'+(lead?" lead":"")+'"><div class="lab">'+esc(lab)+'</div><div class="val num">'+esc(pct(v))+'</div><div class="chg">1d <span>'+esc(bp(d1))+'</span> · 1m <span>'+esc(bp(dm))+'</span></div><div class="asof">'+esc(asof)+'</div></div>';
+  let h="";
+  [["10Y","10-year Treasury",1],["5Y","5-year Treasury"],["3Y","3-year Treasury"],["1Y","1-year Treasury"]].forEach(([k,l,lead])=>{const i=ix(k);h+=tile(l,last[i],last[i]-prev[i],last[i]-first[i],"Treasury, "+fday(last[0]),lead)});
+  h+=tile("SOFR overnight",sl[1],sl[1]-sp[1],sl[1]-sm[1],"NY Fed, "+fday(sl[0]));
+  const A=S.averages;
+  h+='<div class="fig1"><div class="lab">30-day SOFR average</div><div class="val num">'+esc(A.d30.toFixed(3)+"%")+'</div><div class="chg">90-day <span>'+esc(A.d90.toFixed(3)+"%")+'</span></div><div class="asof">NY Fed, '+esc(fday(A.asOf))+'</div></div>';
+  $("figs").innerHTML=h;
+  const st=stale(T.pulledAt)||stale(S.pulledAt);
+  $("rates-src").innerHTML='<span class="chip"><span class="dot'+(st?" stale":"")+'"></span>'+esc((st?"Needs refresh · ":"Live · ")+"pulled "+rel(T.pulledAt))+'</span>';
+  $("trend-asof").textContent=fday(first[0])+" to "+fday(last[0]);
+  $("curve-asof").textContent=fday(last[0])+" vs "+fday(first[0]);
+  // table
+  const keys=["1Y","2Y","3Y","5Y","7Y","10Y","30Y"],req=["1Y","3Y","5Y","10Y"];
+  let tb='<thead><tr><th>Tenor</th><th>'+esc(fday(last[0]))+'</th><th>1d</th><th>1m</th></tr></thead><tbody>';
+  keys.forEach(k=>{const i=ix(k);tb+='<tr'+(req.includes(k)?' class="key"':'')+'><td>'+esc(k)+'</td><td>'+esc(pct(last[i]))+'</td><td>'+esc(bp(last[i]-prev[i]))+'</td><td>'+esc(bp(last[i]-first[i]))+'</td></tr>'});
+  $("tsytable").innerHTML=tb+'</tbody>';
+  // sofr panel
+  $("sofr-asof").textContent="Overnight "+fday(sl[0]);
+  const kv=[["Overnight rate",pct(sl[1])],["30-day average",A.d30.toFixed(5)+"%"],["90-day average",A.d90.toFixed(5)+"%"],["180-day average",A.d180.toFixed(5)+"%"],["SOFR Index",A.index.toFixed(8)],["Volume",S.volumeLatest?"$"+S.volumeLatest.billions.toLocaleString()+"B":"n/a"]];
+  $("sofrkv").innerHTML=kv.map(([a,b])=>'<dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd>').join("");
+  $("sofr-src").textContent="Federal Reserve Bank of New York. Averages as of "+fday(A.asOf)+". Pulled "+ftime(S.pulledAt)+". Line shows "+fday(s[0][0])+" to "+fday(sl[0])+".";
+  draw();
+}
+
+function svgLine(pts){return pts.map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+","+p[1].toFixed(1)).join("")}
+
+function drawTrend(){
+  const el=$("trend");if(!R)return;
+  const W=el.clientWidth,H=el.clientHeight;if(!W||!H)return;
+  const T=R.treasury,c=T.cols,rows=T.rows,i10=c.indexOf("10Y")+1,i5=c.indexOf("5Y")+1;
+  const t0=D(rows[0][0]).getTime(),t1=D(rows[rows.length-1][0]).getTime();
+  const sofr=R.sofr.series.filter(x=>D(x[0]).getTime()>=t0);
+  const all=[...rows.map(r=>r[i10]),...rows.map(r=>r[i5]),...sofr.map(x=>x[1])];
+  let lo=Math.floor(Math.min(...all)*10-1)/10,hi=Math.ceil(Math.max(...all)*10+1)/10;
+  const m={l:44,r:W<520?70:120,t:14,b:28};
+  const X=t=>m.l+(t-t0)/(t1-t0)*(W-m.l-m.r),Y=v=>m.t+(hi-v)/(hi-lo)*(H-m.t-m.b);
+  let g="";
+  const step=(hi-lo)>0.8?0.2:0.1;
+  for(let v=Math.ceil(lo/step)*step;v<=hi+1e-9;v+=step){g+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="var(--rule)"/><text x="'+(m.l-6)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+v.toFixed(1)+'%</text>'}
+  const ticks=rows.filter((r,i)=>i===0||i===rows.length-1||(W>=520&&i%5===0&&i<rows.length-3));
+  ticks.forEach(r=>{g+='<text x="'+X(D(r[0]).getTime())+'" y="'+(H-8)+'" text-anchor="middle">'+esc(fday(r[0]))+'</text>'});
+  const p10=rows.map(r=>[X(D(r[0]).getTime()),Y(r[i10])]),p5=rows.map(r=>[X(D(r[0]).getTime()),Y(r[i5])]),ps=sofr.map(x=>[X(D(x[0]).getTime()),Y(x[1])]);
+  g+='<path d="'+svgLine(ps)+'" fill="none" stroke="var(--sofr)" stroke-width="2" stroke-dasharray="4 3"/>';
+  g+='<path d="'+svgLine(p5)+'" fill="none" stroke="var(--mid)" stroke-width="2.5"/>';
+  g+='<path d="'+svgLine(p10)+'" fill="none" stroke="var(--pink)" stroke-width="3.5"/>';
+  const lastLbl=(pts,v,name,col,dy)=>{const p=pts[pts.length-1];return '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="4" fill="'+col+'"/><text class="lbl" x="'+(p[0]+8)+'" y="'+(p[1]+4+dy)+'" style="fill:'+col+'">'+esc((W<520?"":name+" ")+pct(v))+'</text>'};
+  const L=rows[rows.length-1],SL=sofr[sofr.length-1];
+  const y10=Y(L[i10]),y5=Y(L[i5]);const nudge=Math.abs(y10-y5)<16?(y10<y5?-8:8):0;
+  g+=lastLbl(p10,L[i10],"10Y","var(--pink)",nudge)+lastLbl(p5,L[i5],"5Y","var(--mid)",-nudge)+lastLbl(ps,SL[1],"SOFR","var(--sofr)",0);
+  el.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Line chart of 10-year and 5-year Treasury yields and SOFR">'+g+'</svg>';
+}
+
+function drawCurve(){
+  const el=$("curve");if(!R)return;
+  const W=el.clientWidth,H=el.clientHeight;if(!W||!H)return;
+  const T=R.treasury,c=T.cols,rows=T.rows,last=rows[rows.length-1],first=rows[0];
+  const ks=["3M","6M","1Y","2Y","3Y","5Y","7Y","10Y","20Y","30Y"];
+  const yrs={"3M":.25,"6M":.5,"1Y":1,"2Y":2,"3Y":3,"5Y":5,"7Y":7,"10Y":10,"20Y":20,"30Y":30};
+  const vals=[...ks.map(k=>last[c.indexOf(k)+1]),...ks.map(k=>first[c.indexOf(k)+1])];
+  const lo=Math.floor(Math.min(...vals)*10-1)/10,hi=Math.ceil(Math.max(...vals)*10+1)/10;
+  const m={l:40,r:12,t:12,b:26};
+  const lx=Math.log(.25),ux=Math.log(30);
+  const X=k=>m.l+(Math.log(yrs[k])-lx)/(ux-lx)*(W-m.l-m.r),Y=v=>m.t+(hi-v)/(hi-lo)*(H-m.t-m.b);
+  let g="";
+  for(let v=Math.ceil(lo*5)/5;v<=hi+1e-9;v+=.2){g+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="var(--rule)"/><text x="'+(m.l-6)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+v.toFixed(1)+'</text>'}
+  ["3M","1Y","2Y","5Y","10Y","30Y"].forEach(k=>{g+='<text x="'+X(k)+'" y="'+(H-6)+'" text-anchor="middle">'+k+'</text>'});
+  const line=(r,col,w,dash)=>'<path d="'+svgLine(ks.map(k=>[X(k),Y(r[c.indexOf(k)+1])]))+'" fill="none" stroke="'+col+'" stroke-width="'+w+'"'+(dash?' stroke-dasharray="4 3"':'')+'/>';
+  g+=line(first,"var(--soft)",2,1)+line(last,"var(--pink)",3);
+  g+='<text class="lbl" x="'+(W-m.r)+'" y="'+(Y(last[c.indexOf("30Y")+1])-10)+'" text-anchor="end" style="fill:var(--pink)">'+esc(fday(last[0]))+'</text>';
+  g+='<text x="'+(W-m.r)+'" y="'+(Y(first[c.indexOf("30Y")+1])+18)+'" text-anchor="end">'+esc(fday(first[0]))+'</text>';
+  el.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Treasury yield curve today compared with a month ago">'+g+'</svg>';
+}
+
+function drawSpark(){
+  const el=$("sofrspark");if(!R)return;
+  const W=el.clientWidth,H=el.clientHeight;if(!W||!H)return;
+  const s=R.sofr.series,v=s.map(x=>x[1]);
+  const lo=Math.min(...v)-.05,hi=Math.max(...v)+.05,m={l:4,r:52,t:10,b:20};
+  const X=i=>m.l+i/(s.length-1)*(W-m.l-m.r),Y=x=>m.t+(hi-x)/(hi-lo)*(H-m.t-m.b);
+  const pts=s.map((x,i)=>[X(i),Y(x[1])]);
+  const p=pts[pts.length-1];
+  let g='<path d="'+svgLine(pts)+'L'+p[0]+','+(H-m.b)+'L'+m.l+','+(H-m.b)+'Z" fill="var(--mid)" opacity=".14"/><path d="'+svgLine(pts)+'" fill="none" stroke="var(--mid)" stroke-width="2"/>';
+  g+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="3.5" fill="var(--mid)"/><text class="lbl" x="'+(p[0]+6)+'" y="'+(p[1]+4)+'" style="fill:var(--ink)">'+esc(pct(s[s.length-1][1]))+'</text>';
+  g+='<text x="'+m.l+'" y="'+(H-4)+'">'+esc(fday(s[0][0]))+'</text><text x="'+(W-m.r)+'" y="'+(H-4)+'" text-anchor="end">'+esc(fday(s[s.length-1][0]))+'</text>';
+  el.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="SOFR over three months">'+g+'</svg>';
+}
+
+function draw(){try{drawTrend();drawCurve();drawSpark()}catch(e){}}
+const ro=new ResizeObserver(draw);["trend","curve","sofrspark"].forEach(id=>ro.observe($(id)));
+
+function feedPanel(f){
+  const items=(f.items||[]).map(i=>{const u=safe(i.link);const t=esc(i.t);return '<li>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+t+'</a>':'<span>'+t+'</span>')+'<time datetime="'+esc(i.at)+'">'+esc(ftime(i.at))+'</time></li>'}).join("");
+  const st=stale(f.pulledAt);
+  return '<div class="panel"><div class="feedhead"><h3>'+esc(f.name)+'</h3><small class="chip"><span class="dot'+(st?" stale":"")+'"></span>'+esc((st?"Needs refresh · ":"Live · ")+rel(f.pulledAt))+'</small></div><ol class="items">'+items+'</ol></div>';
+}
+const offCard=f=>'<div class="off"><b><span class="dot off"></span>'+esc(f.name)+' · not connected</b>'+esc(f.note||"")+'</div>';
+
+function renderNews(){
+  if(!N)return;
+  ["cre","world"].forEach(g=>{
+    const fs=N.feeds.filter(f=>f.group===g);
+    $(g).innerHTML=fs.filter(f=>f.status==="live").map(feedPanel).join("")||'<div class="off">No live feed in this section yet.</div>';
+    $(g+"-off").innerHTML=fs.filter(f=>f.status!=="live").map(offCard).join("");
+  });
+  $("cre-pulled").textContent="Each source shows when it was last pulled. Newest first.";
+  $("world-pulled").textContent="Each source shows when it was last pulled.";
+}
+
+function fail(msg){
+  const n='<div class="notice">'+esc(msg)+'</div>';
+  if(!R){$("figs").innerHTML=n;$("finding").textContent="Rates are not available in this view.";}
+  if(!N){$("cre").innerHTML=n;}
+  status();
+}
+
+(async()=>{
+  const get=p=>fetch(p,{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+  const timer=setTimeout(()=>{if(!R||!N)fail("Data is taking longer than usual to load. Panels will fill in when it arrives.")},10000);
+  const [r,n]=await Promise.allSettled([get("data/rates.json"),get("data/news.json")]);
+  clearTimeout(timer);
+  if(r.status==="fulfilled"){R=r.value;renderRates()}else fail("Rates could not be loaded. Nothing is shown rather than old or sample numbers.");
+  if(n.status==="fulfilled"){N=n.value;renderNews()}else fail("Headlines could not be loaded.");
+  status();
+  if(!R&&!N)$("livecount").textContent="Data not available";
+})();
+}
+</script>
+
+</body>
+</html>

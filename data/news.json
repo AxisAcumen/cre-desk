@@ -1,0 +1,295 @@
+{
+ "feeds": [
+  {
+   "group": "cre",
+   "id": "bisnow",
+   "items": [
+    {
+     "t": "The 'Missing Middle' Of The Data Center Industry Is Poised For A Comeback",
+     "link": "https://www.bisnow.com/news/national/data-center-development/the-missing-middle-of-the-data-center-industry-is-poised-for-a-comeback",
+     "at": "2026-12-08T00:40:06Z"
+    },
+    {
+     "t": "Vanbarton Closes On $132M Acquisition, Loan For Back Bay Conversion",
+     "link": "https://www.bisnow.com/news/boston/multifamily/vanbarton-closes-on-132m-acquisition-of-back-bay-building-for-conversion",
+     "at": "2026-12-07T22:47:27Z"
+    },
+    {
+     "t": "Holley Development To Build Industrial Park Near McKinney Airport: The DFW Deal Sheet",
+     "link": "https://www.bisnow.com/news/dallas-ft-worth/deal-sheet/holley-development-to-build-industrial-park-near-mckinney-airport-the-dfw-deal-sheet",
+     "at": "2026-12-07T22:23:02Z"
+    },
+    {
+     "t": "EXCLUSIVE: GreenOak Enters European Data Centre Fray With £750M London Project",
+     "link": "https://www.bisnow.com/news/london/data-center-capital-markets/exclusive-bgo-makes-data-centre-splash-with-pound750m-plus-london-project",
+     "at": "2026-12-07T21:54:20Z"
+    },
+    {
+     "t": "Related Ross Joins Stalled Transit Village Project, Lines Up 1M SF Hospital",
+     "link": "https://www.bisnow.com/news/south-florida/healthcare/report-related-ross-takes-50-stake-in-stalled-transit-village-project-lines-up-1m-sf-hospital",
+     "at": "2026-12-07T21:39:51Z"
+    },
+    {
+     "t": "Institutions Are $1.8T Short On Real Estate. First-Time Fund Managers See An Opening",
+     "link": "https://www.bisnow.com/news/national/capital-markets/institutions-are-1-8t-short-on-real-estate-first-time-fund-managers-see-an-opening",
+     "at": "2026-12-07T20:19:24Z"
+    },
+    {
+     "t": "Bowser Touts 'Fastest' Federal Land Transfer Of Her Tenure With Children's National Deal",
+     "link": "https://www.bisnow.com/news/washington-dc/healthcare/bowser-touts-fastest-federal-land-transfer-of-her-tenure-with-children-s-national",
+     "at": "2026-12-07T19:58:23Z"
+    },
+    {
+     "t": "Miami Heat's Giannis Antetokounmpo Acquires Third Chicago Apartment Building In 2026",
+     "link": "https://www.bisnow.com/news/chicago/multifamily/miami-heat-giannis-antetokounmpo-acquires-third-chicago-apartment-building-in-2026",
+     "at": "2026-12-07T19:44:42Z"
+    }
+   ],
+   "name": "Bisnow",
+   "note": "Sponsored items filtered",
+   "pulledAt": "2026-12-08T00:59:35Z",
+   "status": "live",
+   "url": "https://www.bisnow.com/rss"
+  },
+  {
+   "group": "cre",
+   "id": "co",
+   "items": [
+    {
+     "t": "Podcast: How to Automate CRE Deal Sourcing with AI, with Altrio CEO Raj Singh",
+     "link": "https://commercialobserver.com/2026/12/podcast-how-to-automate-cre-deal-sourcing-with-ai-with-altrio-ceo-raj-singh/",
+     "at": "2026-12-07T22:13:34Z"
+    },
+    {
+     "t": "Sip & Guzzle Owner Inks 8K-SF Retail Lease in Greenwich Village for New Venture",
+     "link": "https://commercialobserver.com/2026/12/lilac-hospitality-lease-103-105-macdougal-street/",
+     "at": "2026-12-07T20:52:19Z"
+    },
+    {
+     "t": "Burlington Stores Taking Over Former Kidstown Location in the Bronx",
+     "link": "https://commercialobserver.com/2026/12/burlington-stores-bronx-lease-100-east-170th-street/",
+     "at": "2026-12-07T20:49:17Z"
+    },
+    {
+     "t": "Kushner’s 1M-SF Monmouth Square 86% Leased With Recent Deals",
+     "link": "https://commercialobserver.com/2026/12/kushner-monmouth-square-leases-new-jersey/",
+     "at": "2026-12-07T20:15:43Z"
+    },
+    {
+     "t": "Selling New York City Can Be a Retail Broker’s Toughest Assignment",
+     "link": "https://commercialobserver.com/2026/12/selling-new-york-city-retail-brokers/",
+     "at": "2026-12-07T20:00:56Z"
+    }
+   ],
+   "name": "Commercial Observer",
+   "note": "Added source; sponsored items filtered",
+   "pulledAt": "2026-12-08T00:59:36Z",
+   "status": "live",
+   "url": "https://commercialobserver.com/feed/"
+  },
+  {
+   "group": "cre",
+   "id": "realdeal",
+   "items": [
+    {
+     "at": "2026-12-07T21:30:00Z",
+     "link": "https://therealdeal.com/new-york/tristate/2026/12/07/surfside-inn-montauk-sold-for-5-8m-to-jon-krasner/",
+     "t": "With $5.8M Surfside Inn buy, Montauk owner eyes renovation of oceanfront site"
+    },
+    {
+     "at": "2026-12-07T20:00:00Z",
+     "link": "https://therealdeal.com/new-york/2026/12/07/hochuls-corporation-tax-pitch-draws-industry-ire/",
+     "t": "Hochul’s corporate, high-earner tax pitches draw industry ire"
+    },
+    {
+     "at": "2026-12-07T19:09:39Z",
+     "link": "https://therealdeal.com/new-york/2026/12/07/sl-green-buys-aby-rosens-350-madison-avenue/",
+     "t": "SL Green, Aby Rosen end development standoff with Madison Avenue deal"
+    },
+    {
+     "at": "2026-12-07T19:08:23Z",
+     "link": "https://therealdeal.com/new-york/2026/12/07/mortgage-reit-knocked-off-new-york-stock-exchange/",
+     "t": "Mortgage REIT falls off New York Stock Exchange"
+    },
+    {
+     "at": "2026-12-07T17:45:00Z",
+     "link": "https://therealdeal.com/new-york/2026/12/07/fisher-brothers-finds-605-third-tenant-after-stake-sale/",
+     "t": "Fisher Brothers signs law firm to 76K sf at 605 Third Ave"
+    },
+    {
+     "at": "2026-12-07T17:00:00Z",
+     "link": "https://therealdeal.com/new-york/2026/12/07/manhattans-trophy-market-notches-best-week-in-a-decade/",
+     "t": "Manhattan’s trophy market notches best week of deals in more than a decade"
+    },
+    {
+     "at": "2026-12-07T16:33:09Z",
+     "link": "https://therealdeal.com/new-york/2026/12/07/ny-rent-stabilized-landlord-group-lobbying-up-45/",
+     "t": "Rent-stabilized landlords ramp up lobbying spending by 45%"
+    },
+    {
+     "at": "2026-12-07T15:36:12Z",
+     "link": "https://therealdeal.com/new-york/2026/12/07/commonwealth-partners-refinances-hudson-commons-complex/",
+     "t": "CommonWealth Partners snag $450M refi for Hudson Commons complex"
+    }
+   ],
+   "name": "The Real Deal (New York)",
+   "note": "Public publisher feed; New York edition",
+   "pulledAt": "2026-12-07T23:48:00Z",
+   "status": "live",
+   "url": "https://therealdeal.com/new-york/feed/"
+  },
+  {
+   "group": "cre",
+   "id": "globest",
+   "name": "GlobeSt",
+   "note": "Feed returned an error on Dec 1 and Dec 3 tests. Needs a working feed or licensed access.",
+   "status": "off"
+  },
+  {
+   "group": "cre",
+   "id": "connectcre",
+   "name": "ConnectCRE",
+   "note": "Site blocks automated reading of its feed. Needs publisher permission.",
+   "status": "off"
+  },
+  {
+   "group": "cre",
+   "id": "costar",
+   "name": "CoStar",
+   "note": "No public feed or API. Needs a CoStar license through the firm.",
+   "status": "off"
+  },
+  {
+   "group": "cre",
+   "id": "trepp",
+   "name": "Trepp",
+   "note": "No public headline feed found. TreppWire is a paid service.",
+   "status": "off"
+  },
+  {
+   "group": "cre",
+   "id": "nrei",
+   "name": "National Real Estate Investor",
+   "note": "Now part of WealthManagement.com, whose only feed mixes all topics. No real estate feed found.",
+   "status": "off"
+  },
+  {
+   "group": "world",
+   "id": "wsj",
+   "items": [
+    {
+     "t": "Nikkei Falls 1.1%, Dragged by Electronics Makers, Trading Houses",
+     "link": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405",
+     "at": "2026-12-08T00:23:00Z"
+    },
+    {
+     "t": "Twitchy Trading Strategies Are Fueling Market Volatility",
+     "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6",
+     "at": "2026-12-08T00:00:00Z"
+    },
+    {
+     "t": "The WSJ Dollar Index Falls 0.17% to 99.34",
+     "link": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904",
+     "at": "2026-12-07T23:22:00Z"
+    },
+    {
+     "t": "Comex Gold Settles 0.05% Higher at $3758.40",
+     "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b",
+     "at": "2026-12-07T23:20:00Z"
+    },
+    {
+     "t": "U.S. Stocks Fall as Flight From Tech Continues",
+     "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942",
+     "at": "2026-12-07T23:01:00Z"
+    },
+    {
+     "t": "Health Care Roundup: Market Talk",
+     "link": "https://www.wsj.com/business/health-care-roundup-market-talk-6d4eca81",
+     "at": "2026-12-07T22:05:00Z"
+    }
+   ],
+   "name": "WSJ Markets",
+   "note": "Dow Jones public feed; added source",
+   "pulledAt": "2026-12-08T00:59:36Z",
+   "status": "live",
+   "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+  },
+  {
+   "group": "world",
+   "id": "fed",
+   "items": [
+    {
+     "t": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+     "at": "2026-11-24T19:00:00Z"
+    },
+    {
+     "t": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+     "at": "2026-11-18T19:00:00Z"
+    },
+    {
+     "t": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+     "at": "2026-11-12T17:45:00Z"
+    },
+    {
+     "t": "Federal Reserve issues FOMC statement",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+     "at": "2026-10-28T18:00:00Z"
+    },
+    {
+     "t": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+     "at": "2026-10-13T18:00:00Z"
+    },
+    {
+     "t": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+     "at": "2026-10-07T18:00:00Z"
+    }
+   ],
+   "name": "Federal Reserve: monetary policy",
+   "note": "Official Federal Reserve feed",
+   "pulledAt": "2026-12-08T00:59:36Z",
+   "status": "live",
+   "url": "https://www.federalreserve.gov/feeds/press_monetary.xml"
+  },
+  {
+   "group": "world",
+   "id": "ft",
+   "name": "Financial Times",
+   "note": "Tested Dec 5: ft.com is closed to this data pipeline, and its headlines need an FT license or the firm's subscription.",
+   "status": "off"
+  },
+  {
+   "group": "world",
+   "id": "economist",
+   "name": "The Economist",
+   "note": "Tested Dec 5: economist.com is closed to this data pipeline, and its content needs a license.",
+   "status": "off"
+  },
+  {
+   "group": "world",
+   "id": "bbc",
+   "name": "BBC Business",
+   "note": "Retested Dec 5: BBC's free feed is closed to this data pipeline. Needs a different route.",
+   "status": "off"
+  },
+  {
+   "group": "world",
+   "id": "cnbc",
+   "name": "CNBC Real Estate",
+   "note": "Tested Dec 5: CNBC refuses automated reading of its feed.",
+   "status": "off"
+  },
+  {
+   "group": "world",
+   "id": "marketwatch",
+   "name": "MarketWatch",
+   "note": "Tested Dec 5: marketwatch.com is closed to this data pipeline.",
+   "status": "off"
+  }
+ ],
+ "pulledAt": "2026-12-08T00:59:36Z"
+}

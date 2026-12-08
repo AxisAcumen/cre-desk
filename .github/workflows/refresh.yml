@@ -1,0 +1,45 @@
+name: Refresh data
+
+on:
+  schedule:
+    # 00:43 UTC Tue-Sat = 7:43 PM ET Mon-Fri while Eastern Standard Time is in effect
+    # (8:43 PM ET during daylight time). GitHub may start scheduled runs some minutes late.
+    - cron: "43 0 * * 2-6"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pull official sources
+        id: pull
+        continue-on-error: true
+        run: python3 scripts/refresh.py
+
+      - name: Commit changed data
+        run: |
+          if git diff --quiet -- data; then
+            echo "No data changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data
+            git commit -m "Refresh data $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      - name: Flag a failed source
+        if: steps.pull.outcome == 'failure'
+        run: |
+          echo "At least one source failed or did not read back cleanly. Its previous values were kept. See the job summary."
+          exit 1
