@@ -5,6 +5,16 @@
    "id": "bisnow",
    "items": [
     {
+     "t": "Adam Neumann's Flow And Canada Global Trade Assets: The South Florida Deal Sheet",
+     "link": "https://www.bisnow.com/news/south-florida/deal-sheet/adam-neumann-flow-canada-global-trade-assets-south-florida-deal-sheet",
+     "at": "2026-12-08T01:19:48Z"
+    },
+    {
+     "t": "Congressional Democrats Renew Push To Create $30B Federal Housing Development Authority",
+     "link": "https://www.bisnow.com/news/national/affordable-housing/smith-aoc-renew-30b-push-for-federal-housing-development-authority",
+     "at": "2026-12-08T00:54:43Z"
+    },
+    {
      "t": "The 'Missing Middle' Of The Data Center Industry Is Poised For A Comeback",
      "link": "https://www.bisnow.com/news/national/data-center-development/the-missing-middle-of-the-data-center-industry-is-poised-for-a-comeback",
      "at": "2026-12-08T00:40:06Z"
@@ -33,21 +43,11 @@
      "t": "Institutions Are $1.8T Short On Real Estate. First-Time Fund Managers See An Opening",
      "link": "https://www.bisnow.com/news/national/capital-markets/institutions-are-1-8t-short-on-real-estate-first-time-fund-managers-see-an-opening",
      "at": "2026-12-07T20:19:24Z"
-    },
-    {
-     "t": "Bowser Touts 'Fastest' Federal Land Transfer Of Her Tenure With Children's National Deal",
-     "link": "https://www.bisnow.com/news/washington-dc/healthcare/bowser-touts-fastest-federal-land-transfer-of-her-tenure-with-children-s-national",
-     "at": "2026-12-07T19:58:23Z"
-    },
-    {
-     "t": "Miami Heat's Giannis Antetokounmpo Acquires Third Chicago Apartment Building In 2026",
-     "link": "https://www.bisnow.com/news/chicago/multifamily/miami-heat-giannis-antetokounmpo-acquires-third-chicago-apartment-building-in-2026",
-     "at": "2026-12-07T19:44:42Z"
     }
    ],
    "name": "Bisnow",
    "note": "Sponsored items filtered",
-   "pulledAt": "2026-12-08T00:59:35Z",
+   "pulledAt": "2026-12-08T13:23:52Z",
    "status": "live",
    "url": "https://www.bisnow.com/rss"
   },
@@ -55,6 +55,11 @@
    "group": "cre",
    "id": "co",
    "items": [
+    {
+     "t": "The Healthy Malls Stalked by Commercial Mortgage-Backed Securities Defaults",
+     "link": "https://commercialobserver.com/2026/12/malls-commercial-mortgage-backed-securities-defaults/",
+     "at": "2026-12-08T11:00:11Z"
+    },
     {
      "t": "Podcast: How to Automate CRE Deal Sourcing with AI, with Altrio CEO Raj Singh",
      "link": "https://commercialobserver.com/2026/12/podcast-how-to-automate-cre-deal-sourcing-with-ai-with-altrio-ceo-raj-singh/",
@@ -74,16 +79,11 @@
      "t": "Kushner’s 1M-SF Monmouth Square 86% Leased With Recent Deals",
      "link": "https://commercialobserver.com/2026/12/kushner-monmouth-square-leases-new-jersey/",
      "at": "2026-12-07T20:15:43Z"
-    },
-    {
-     "t": "Selling New York City Can Be a Retail Broker’s Toughest Assignment",
-     "link": "https://commercialobserver.com/2026/12/selling-new-york-city-retail-brokers/",
-     "at": "2026-12-07T20:00:56Z"
     }
    ],
    "name": "Commercial Observer",
    "note": "Added source; sponsored items filtered",
-   "pulledAt": "2026-12-08T00:59:36Z",
+   "pulledAt": "2026-12-08T13:23:52Z",
    "status": "live",
    "url": "https://commercialobserver.com/feed/"
   },
@@ -178,39 +178,39 @@
    "id": "wsj",
    "items": [
     {
-     "t": "Nikkei Falls 1.1%, Dragged by Electronics Makers, Trading Houses",
-     "link": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405",
-     "at": "2026-12-08T00:23:00Z"
+     "t": "IRS Pays More Than $310 Million in Largest-Ever Whistleblower Award",
+     "link": "https://www.wsj.com/politics/policy/irs-pays-more-than-310-million-in-largest-ever-whistleblower-award-5754aad4",
+     "at": "2026-12-08T13:00:00Z"
     },
     {
-     "t": "Twitchy Trading Strategies Are Fueling Market Volatility",
-     "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6",
-     "at": "2026-12-08T00:00:00Z"
+     "t": "Gold Can Glitter Again, but Be Careful What You Wish For",
+     "link": "https://www.wsj.com/finance/stocks/gold-can-glitter-again-but-be-careful-what-you-wish-for-ff01a45b",
+     "at": "2026-12-08T11:27:00Z"
     },
     {
-     "t": "The WSJ Dollar Index Falls 0.17% to 99.34",
-     "link": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904",
-     "at": "2026-12-07T23:22:00Z"
+     "t": "Fed Chairman Warsh’s Strategy of Saying Less",
+     "link": "https://www.wsj.com/finance/investing/fed-chairman-warshs-strategy-of-saying-less-7a8e73f2",
+     "at": "2026-12-08T11:26:00Z"
     },
     {
-     "t": "Comex Gold Settles 0.05% Higher at $3758.40",
-     "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b",
-     "at": "2026-12-07T23:20:00Z"
+     "t": "Why Musk’s Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen",
+     "link": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594",
+     "at": "2026-12-08T11:01:00Z"
     },
     {
-     "t": "U.S. Stocks Fall as Flight From Tech Continues",
-     "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942",
-     "at": "2026-12-07T23:01:00Z"
+     "t": "Will Warsh Backstop the Market?",
+     "link": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec",
+     "at": "2026-12-08T10:52:00Z"
     },
     {
-     "t": "Health Care Roundup: Market Talk",
-     "link": "https://www.wsj.com/business/health-care-roundup-market-talk-6d4eca81",
-     "at": "2026-12-07T22:05:00Z"
+     "t": "Buffett’s Investments Traced the Rise and Fall of American Brands",
+     "link": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d",
+     "at": "2026-12-08T10:30:00Z"
     }
    ],
    "name": "WSJ Markets",
    "note": "Dow Jones public feed; added source",
-   "pulledAt": "2026-12-08T00:59:36Z",
+   "pulledAt": "2026-12-08T13:23:53Z",
    "status": "live",
    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
   },
@@ -251,7 +251,7 @@
    ],
    "name": "Federal Reserve: monetary policy",
    "note": "Official Federal Reserve feed",
-   "pulledAt": "2026-12-08T00:59:36Z",
+   "pulledAt": "2026-12-08T13:23:53Z",
    "status": "live",
    "url": "https://www.federalreserve.gov/feeds/press_monetary.xml"
   },
@@ -291,5 +291,5 @@
    "status": "off"
   }
  ],
- "pulledAt": "2026-12-08T00:59:36Z"
+ "pulledAt": "2026-12-08T13:23:53Z"
 }
