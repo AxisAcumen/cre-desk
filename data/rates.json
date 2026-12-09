@@ -9,7 +9,7 @@
    "source": "Federal Reserve Bank of New York, SOFR Averages and Index",
    "url": "https://markets.newyorkfed.org/api/rates/secured/sofrai/last/1.json"
   },
-  "pulledAt": "2026-12-08T13:23:52Z",
+  "pulledAt": "2026-12-09T12:00:13Z",
   "series": [
    [
     "2026-08-26",
@@ -317,7 +317,7 @@
    "20Y",
    "30Y"
   ],
-  "pulledAt": "2026-12-08T13:23:51Z",
+  "pulledAt": "2026-12-09T12:00:12Z",
   "rows": [
    [
     "2026-11-02",
@@ -726,6 +726,23 @@
     5.01,
     5.41,
     5.37
+   ],
+   [
+    "2026-12-08",
+    4.29,
+    4.32,
+    4.36,
+    4.37,
+    4.47,
+    4.54,
+    4.71,
+    4.83,
+    4.81,
+    4.85,
+    4.92,
+    5.01,
+    5.42,
+    5.38
    ]
   ],
   "source": "U.S. Treasury, Daily Treasury Par Yield Curve Rates",
