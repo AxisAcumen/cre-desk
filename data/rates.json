@@ -1,20 +1,16 @@
 {
  "sofr": {
   "averages": {
-   "asOf": "2026-12-15",
-   "d180": 3.80897,
-   "d30": 3.97717,
-   "d90": 3.93593,
-   "index": 1.27135621,
+   "asOf": "2026-12-16",
+   "d180": 3.81226,
+   "d30": 3.9872,
+   "d90": 3.94244,
+   "index": 1.27150454,
    "source": "Federal Reserve Bank of New York, SOFR Averages and Index",
    "url": "https://markets.newyorkfed.org/api/rates/secured/sofrai/last/1.json"
   },
-  "pulledAt": "2026-12-16T11:56:35Z",
+  "pulledAt": "2026-12-17T06:39:08Z",
   "series": [
-   [
-    "2026-09-02",
-    3.65
-   ],
    [
     "2026-09-03",
     3.66
@@ -290,14 +286,18 @@
    [
     "2026-12-14",
     4.14
+   ],
+   [
+    "2026-12-15",
+    4.2
    ]
   ],
   "source": "Federal Reserve Bank of New York, SOFR",
   "status": "live",
   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/70.json",
   "volumeLatest": {
-   "date": "2026-12-14",
-   "billions": 3270
+   "date": "2026-12-15",
+   "billions": 3336
   }
  },
  "treasury": {
@@ -317,25 +317,8 @@
    "20Y",
    "30Y"
   ],
-  "pulledAt": "2026-12-16T11:56:35Z",
+  "pulledAt": "2026-12-17T06:39:08Z",
   "rows": [
-   [
-    "2026-11-09",
-    4.04,
-    4.13,
-    4.19,
-    4.24,
-    4.2,
-    4.26,
-    4.38,
-    4.56,
-    4.58,
-    4.67,
-    4.76,
-    4.88,
-    5.29,
-    5.26
-   ],
    [
     "2026-11-10",
     4.05,
@@ -743,6 +726,23 @@
     4.84,
     5.27,
     5.24
+   ],
+   [
+    "2026-12-16",
+    4.3,
+    4.34,
+    4.4,
+    4.39,
+    4.5,
+    4.58,
+    4.69,
+    4.71,
+    4.7,
+    4.73,
+    4.8,
+    4.9,
+    5.33,
+    5.3
    ]
   ],
   "source": "U.S. Treasury, Daily Treasury Par Yield Curve Rates",
