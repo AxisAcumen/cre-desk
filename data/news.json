@@ -47,7 +47,7 @@
    ],
    "name": "Bisnow",
    "note": "Sponsored items filtered",
-   "pulledAt": "2026-12-24T06:45:14Z",
+   "pulledAt": "2026-12-25T06:59:58Z",
    "status": "live",
    "url": "https://www.bisnow.com/rss"
   },
@@ -56,34 +56,34 @@
    "id": "co",
    "items": [
     {
-     "t": "Pershing Square Foundation Finishes Buying Upper West Side Life Sciences Project",
-     "link": "https://commercialobserver.com/2026/12/pershing-square-completes-purchase-for-upper-west-side-life-sciences-project/",
-     "at": "2026-12-23T22:00:29Z"
+     "t": "Say Coffee to Open Second Manhattan Location at 570 Ninth Avenue",
+     "link": "https://commercialobserver.com/2026/12/say-coffee-lease-570-ninth-avenue/",
+     "at": "2026-12-24T19:00:46Z"
     },
     {
-     "t": "Simpson Thacher & Bartlett Takes 180K SF at Historic D.C. Office",
-     "link": "https://commercialobserver.com/2026/12/simpson-thacher-bartlett-dc-1445-new-york-avenue/",
-     "at": "2026-12-23T21:35:12Z"
+     "t": "Garfield, Broad Creek Buy 210K-SF D.C. Office Building at Steep Discount",
+     "link": "https://commercialobserver.com/2026/12/dc-garfield-broad-creek-office/",
+     "at": "2026-12-24T18:45:52Z"
     },
     {
-     "t": "Art Gallery Sperone Westwater Sells 257 Bowery for $26M",
-     "link": "https://commercialobserver.com/2026/12/art-gallery-sperone-westwater-sells-257-bowery/",
-     "at": "2026-12-23T21:06:36Z"
+     "t": "California Population Decline Adds Pressure to Multifamily Market",
+     "link": "https://commercialobserver.com/2026/12/california-population-decline-housing/",
+     "at": "2026-12-24T18:35:24Z"
     },
     {
-     "t": "San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion",
-     "link": "https://commercialobserver.com/2026/12/san-diego-downtown-office-to-resi-101-ash/",
-     "at": "2026-12-23T21:00:18Z"
+     "t": "Citi Offloads Last of Would-Be Queens Campus for $24M",
+     "link": "https://commercialobserver.com/2026/12/citi-sells-two-court-square-offices-maddd-equities/",
+     "at": "2026-12-24T17:48:23Z"
     },
     {
-     "t": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
-     "link": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/",
-     "at": "2026-12-23T18:30:34Z"
+     "t": "TF Cornerstone Acquires 304K-SF Brooklyn Warehouse for $225M",
+     "link": "https://commercialobserver.com/2026/12/tf-cornerstone-acquires-brooklyn-warehouse-930-flushing-avenue/",
+     "at": "2026-12-24T17:37:28Z"
     }
    ],
    "name": "Commercial Observer",
    "note": "Added source; sponsored items filtered",
-   "pulledAt": "2026-12-24T06:45:15Z",
+   "pulledAt": "2026-12-25T06:59:58Z",
    "status": "live",
    "url": "https://commercialobserver.com/feed/"
   },
@@ -178,39 +178,39 @@
    "id": "wsj",
    "items": [
     {
-     "t": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
-     "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7",
-     "at": "2026-12-24T05:29:00Z"
-    },
-    {
-     "t": "Gold Falls; Prices May Remain Weighed by Elevated Yields",
-     "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b",
-     "at": "2026-12-24T02:29:00Z"
-    },
-    {
-     "t": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
-     "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132",
-     "at": "2026-12-24T01:58:00Z"
-    },
-    {
-     "t": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
-     "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2",
-     "at": "2026-12-24T01:07:00Z"
-    },
-    {
-     "t": "Nikkei Rises 1.1%, Led by Chip-Related Stocks",
-     "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a",
-     "at": "2026-12-24T00:58:00Z"
-    },
-    {
      "t": "Basic Materials Roundup: Market Talk",
-     "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-26f0a423",
-     "at": "2026-12-23T22:00:00Z"
+     "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b",
+     "at": "2026-12-24T22:32:00Z"
+    },
+    {
+     "t": "U.S. Dollar Little Changed",
+     "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2",
+     "at": "2026-12-24T20:36:00Z"
+    },
+    {
+     "t": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks",
+     "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132",
+     "at": "2026-12-24T19:17:00Z"
+    },
+    {
+     "t": "U.S. Natural Gas Futures Settle Lower on Weather Outlook",
+     "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7",
+     "at": "2026-12-24T18:53:00Z"
+    },
+    {
+     "t": "U.S. Stocks Climb as Santa Rally Window Opens",
+     "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde",
+     "at": "2026-12-24T18:42:00Z"
+    },
+    {
+     "t": "Gold Settles Higher as Oil Prices, Dollar Slip",
+     "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b",
+     "at": "2026-12-24T18:37:00Z"
     }
    ],
    "name": "WSJ Markets",
    "note": "Dow Jones public feed; added source",
-   "pulledAt": "2026-12-24T06:45:15Z",
+   "pulledAt": "2026-12-25T06:59:59Z",
    "status": "live",
    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
   },
@@ -251,7 +251,7 @@
    ],
    "name": "Federal Reserve: monetary policy",
    "note": "Official Federal Reserve feed",
-   "pulledAt": "2026-12-24T06:45:15Z",
+   "pulledAt": "2026-12-25T06:59:59Z",
    "status": "live",
    "url": "https://www.federalreserve.gov/feeds/press_monetary.xml"
   },
@@ -291,5 +291,5 @@
    "status": "off"
   }
  ],
- "pulledAt": "2026-12-24T06:45:15Z"
+ "pulledAt": "2026-12-25T06:59:59Z"
 }
