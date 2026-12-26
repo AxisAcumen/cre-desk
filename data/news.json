@@ -47,7 +47,7 @@
    ],
    "name": "Bisnow",
    "note": "Sponsored items filtered",
-   "pulledAt": "2026-12-25T06:59:58Z",
+   "pulledAt": "2026-12-26T06:42:00Z",
    "status": "live",
    "url": "https://www.bisnow.com/rss"
   },
@@ -83,7 +83,7 @@
    ],
    "name": "Commercial Observer",
    "note": "Added source; sponsored items filtered",
-   "pulledAt": "2026-12-25T06:59:58Z",
+   "pulledAt": "2026-12-26T06:42:00Z",
    "status": "live",
    "url": "https://commercialobserver.com/feed/"
   },
@@ -178,6 +178,26 @@
    "id": "wsj",
    "items": [
     {
+     "t": "Opinion | The Benefit of High Credit-Card Interest",
+     "link": "https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61",
+     "at": "2026-12-25T20:00:00Z"
+    },
+    {
+     "t": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
+     "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5",
+     "at": "2026-12-25T15:19:00Z"
+    },
+    {
+     "t": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
+     "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5",
+     "at": "2026-12-25T15:19:00Z"
+    },
+    {
+     "t": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
+     "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
+     "at": "2026-12-25T10:30:00Z"
+    },
+    {
      "t": "Basic Materials Roundup: Market Talk",
      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b",
      "at": "2026-12-24T22:32:00Z"
@@ -186,31 +206,11 @@
      "t": "U.S. Dollar Little Changed",
      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2",
      "at": "2026-12-24T20:36:00Z"
-    },
-    {
-     "t": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks",
-     "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132",
-     "at": "2026-12-24T19:17:00Z"
-    },
-    {
-     "t": "U.S. Natural Gas Futures Settle Lower on Weather Outlook",
-     "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7",
-     "at": "2026-12-24T18:53:00Z"
-    },
-    {
-     "t": "U.S. Stocks Climb as Santa Rally Window Opens",
-     "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde",
-     "at": "2026-12-24T18:42:00Z"
-    },
-    {
-     "t": "Gold Settles Higher as Oil Prices, Dollar Slip",
-     "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b",
-     "at": "2026-12-24T18:37:00Z"
     }
    ],
    "name": "WSJ Markets",
    "note": "Dow Jones public feed; added source",
-   "pulledAt": "2026-12-25T06:59:59Z",
+   "pulledAt": "2026-12-26T06:42:00Z",
    "status": "live",
    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
   },
@@ -251,7 +251,7 @@
    ],
    "name": "Federal Reserve: monetary policy",
    "note": "Official Federal Reserve feed",
-   "pulledAt": "2026-12-25T06:59:59Z",
+   "pulledAt": "2026-12-26T06:42:00Z",
    "status": "live",
    "url": "https://www.federalreserve.gov/feeds/press_monetary.xml"
   },
@@ -291,5 +291,5 @@
    "status": "off"
   }
  ],
- "pulledAt": "2026-12-25T06:59:59Z"
+ "pulledAt": "2026-12-26T06:42:00Z"
 }

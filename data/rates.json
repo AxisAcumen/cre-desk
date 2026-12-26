@@ -9,7 +9,7 @@
    "source": "Federal Reserve Bank of New York, SOFR Averages and Index",
    "url": "https://markets.newyorkfed.org/api/rates/secured/sofrai/last/1.json"
   },
-  "pulledAt": "2026-12-25T06:59:57Z",
+  "pulledAt": "2026-12-26T06:41:59Z",
   "series": [
    [
     "2026-09-14",
@@ -317,7 +317,7 @@
    "20Y",
    "30Y"
   ],
-  "pulledAt": "2026-12-25T06:59:57Z",
+  "pulledAt": "2026-12-26T06:41:59Z",
   "rows": [
    [
     "2026-11-18",
