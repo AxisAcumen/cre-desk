@@ -47,7 +47,7 @@
    ],
    "name": "Bisnow",
    "note": "Sponsored items filtered",
-   "pulledAt": "2026-12-30T07:19:41Z",
+   "pulledAt": "2026-12-31T07:24:45Z",
    "status": "live",
    "url": "https://www.bisnow.com/rss"
   },
@@ -56,34 +56,34 @@
    "id": "co",
    "items": [
     {
-     "t": "Bank OZK Provides $93M Loan for Boca Raton Rental",
-     "link": "https://commercialobserver.com/2026/12/beztak-wexford-bocora-bank-ozk/",
-     "at": "2026-12-29T22:05:04Z"
+     "t": "Cole Haan Returning to SoHo With 584 Broadway Lease",
+     "link": "https://commercialobserver.com/2026/12/cole-haan-584-broadway-lease/",
+     "at": "2026-12-30T21:15:21Z"
     },
     {
-     "t": "MetLife Sells Downtown D.C. Office Building to Capstone for $136M",
-     "link": "https://commercialobserver.com/2026/12/metlife-dc-office-capstone/",
-     "at": "2026-12-29T20:45:52Z"
+     "t": "Real Capital Solutions Buys D.C. Office Tower for Nearly 70% Discount",
+     "link": "https://commercialobserver.com/2026/12/dc-real-capital-office-american-realty-1130-connecticut/",
+     "at": "2026-12-30T20:05:46Z"
     },
     {
-     "t": "Mosaic Industrial Buys Orange County Business Park From Koll for $55M",
-     "link": "https://commercialobserver.com/2026/12/mosaic-industrial-california-koll/",
-     "at": "2026-12-29T20:00:12Z"
+     "t": "Terreno Realty Buys Bronx Recycling Facility for $35.9M",
+     "link": "https://commercialobserver.com/2026/12/terreno-realty-acquires-bronx-900-east-138th-street/",
+     "at": "2026-12-30T19:18:42Z"
     },
     {
-     "t": "Zom Affiliate Lands $84M for Second Miami-Dade Rental Near Ludlam Trail",
-     "link": "https://commercialobserver.com/2026/12/zom-living-miline-ii-ludlam-trail-miami/",
-     "at": "2026-12-29T19:40:29Z"
+     "t": "Russell Galbut and Oak Row Propose 36-Story Tower in Miami Beach Via Live Local",
+     "link": "https://commercialobserver.com/2026/12/russell-galbut-oak-row-equities-mondrian-south-beach-miami-gfo/",
+     "at": "2026-12-30T18:50:50Z"
     },
     {
-     "t": "Adam Gallistel Out as CBRE Investment Management Co-CEO After 21 Months",
-     "link": "https://commercialobserver.com/2026/12/adam-gallistel-cbre-investment-management-departure/",
-     "at": "2026-12-29T19:13:22Z"
+     "t": "Integritas Capital Lends $30M on Chinatown Office-to-Resi Conversion",
+     "link": "https://commercialobserver.com/2026/12/integritas-capital-office-to-resi-conversion-chinatown-manhattan/",
+     "at": "2026-12-30T17:41:13Z"
     }
    ],
    "name": "Commercial Observer",
    "note": "Added source; sponsored items filtered",
-   "pulledAt": "2026-12-30T07:19:41Z",
+   "pulledAt": "2026-12-31T07:24:45Z",
    "status": "live",
    "url": "https://commercialobserver.com/feed/"
   },
@@ -178,39 +178,39 @@
    "id": "wsj",
    "items": [
     {
-     "t": "Nikkei Rises 0.5%, Led by Tech Stocks",
-     "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768",
-     "at": "2026-12-30T06:51:00Z"
+     "t": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
+     "link": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993",
+     "at": "2026-12-31T07:17:00Z"
     },
     {
-     "t": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
-     "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3",
-     "at": "2026-12-30T06:09:00Z"
+     "t": "Hong Kong Stocks End 2026 11% Lower, Breaking Two-Year Winning Streak",
+     "link": "https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0",
+     "at": "2026-12-31T07:06:00Z"
     },
     {
-     "t": "Oil Markets Shift Focus to Supply Disruptions",
-     "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42",
-     "at": "2026-12-30T03:56:00Z"
+     "t": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
+     "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447",
+     "at": "2026-12-31T06:47:00Z"
     },
     {
-     "t": "Dollar’s Gains Vs Yen Has Been Capped This Year",
-     "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0",
-     "at": "2026-12-30T03:15:00Z"
+     "t": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
+     "link": "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784",
+     "at": "2026-12-31T03:45:00Z"
     },
     {
-     "t": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
-     "link": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f",
-     "at": "2026-12-30T03:00:00Z"
+     "t": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End",
+     "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78",
+     "at": "2026-12-31T02:43:00Z"
     },
     {
-     "t": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
-     "link": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67",
-     "at": "2026-12-30T02:00:00Z"
+     "t": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
+     "link": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
+     "at": "2026-12-31T02:00:00Z"
     }
    ],
    "name": "WSJ Markets",
    "note": "Dow Jones public feed; added source",
-   "pulledAt": "2026-12-30T07:19:41Z",
+   "pulledAt": "2026-12-31T07:24:45Z",
    "status": "live",
    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
   },
@@ -218,6 +218,11 @@
    "group": "world",
    "id": "fed",
    "items": [
+    {
+     "t": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+     "at": "2026-12-30T19:00:00Z"
+    },
     {
      "t": "Federal Reserve issues FOMC statement",
      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -242,16 +247,11 @@
      "t": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
      "at": "2026-11-12T17:45:00Z"
-    },
-    {
-     "t": "Federal Reserve issues FOMC statement",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-     "at": "2026-10-28T18:00:00Z"
     }
    ],
    "name": "Federal Reserve: monetary policy",
    "note": "Official Federal Reserve feed",
-   "pulledAt": "2026-12-30T07:19:41Z",
+   "pulledAt": "2026-12-31T07:24:45Z",
    "status": "live",
    "url": "https://www.federalreserve.gov/feeds/press_monetary.xml"
   },
@@ -291,5 +291,5 @@
    "status": "off"
   }
  ],
- "pulledAt": "2026-12-30T07:19:41Z"
+ "pulledAt": "2026-12-31T07:24:45Z"
 }
