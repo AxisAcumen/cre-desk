@@ -1,20 +1,16 @@
 {
  "sofr": {
   "averages": {
-   "asOf": "2026-12-30",
-   "d180": 3.85709,
-   "d30": 4.10788,
-   "d90": 3.99268,
-   "index": 1.27358027,
+   "asOf": "2026-12-31",
+   "d180": 3.86027,
+   "d30": 4.11356,
+   "d90": 3.99638,
+   "index": 1.27372885,
    "source": "Federal Reserve Bank of New York, SOFR Averages and Index",
    "url": "https://markets.newyorkfed.org/api/rates/secured/sofrai/last/1.json"
   },
-  "pulledAt": "2026-12-31T07:24:45Z",
+  "pulledAt": "2027-01-01T07:39:54Z",
   "series": [
-   [
-    "2026-09-17",
-    3.85
-   ],
    [
     "2026-09-18",
     3.85
@@ -290,14 +286,18 @@
    [
     "2026-12-29",
     4.21
+   ],
+   [
+    "2026-12-30",
+    4.2
    ]
   ],
   "source": "Federal Reserve Bank of New York, SOFR",
   "status": "live",
   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/70.json",
   "volumeLatest": {
-   "date": "2026-12-29",
-   "billions": 3277
+   "date": "2026-12-30",
+   "billions": 3247
   }
  },
  "treasury": {
