@@ -47,7 +47,7 @@
    ],
    "name": "Bisnow",
    "note": "Sponsored items filtered",
-   "pulledAt": "2027-01-01T07:39:55Z",
+   "pulledAt": "2027-01-02T07:11:40Z",
    "status": "live",
    "url": "https://www.bisnow.com/rss"
   },
@@ -55,6 +55,11 @@
    "group": "cre",
    "id": "co",
    "items": [
+    {
+     "t": "Midtown Manhattan’s Office Availability Falls to Pre-Pandemic Levels",
+     "link": "https://commercialobserver.com/2027/01/manhattan-q4-2026-office-market-report/",
+     "at": "2027-01-01T14:00:55Z"
+    },
     {
      "t": "Westfield Buys Remaining Stake in L.A.’s Westfield Topanga Mall for $392M",
      "link": "https://commercialobserver.com/2026/12/westfield-stake-in-la-westfield-topanga/",
@@ -74,16 +79,11 @@
      "t": "Nomura Refis Ocean Drive Hotel in Miami Beach With $53M",
      "link": "https://commercialobserver.com/2026/12/nomura-ocean-drive-south-beach-balfour-hotel/",
      "at": "2026-12-31T18:05:13Z"
-    },
-    {
-     "t": "Haven’t Made Resolutions for `27? Let Us Suggest a Few.",
-     "link": "https://commercialobserver.com/2026/12/commercial-real-estate-resolutions-2027/",
-     "at": "2026-12-31T13:00:45Z"
     }
    ],
    "name": "Commercial Observer",
    "note": "Added source; sponsored items filtered",
-   "pulledAt": "2027-01-01T07:39:55Z",
+   "pulledAt": "2027-01-02T07:11:40Z",
    "status": "live",
    "url": "https://commercialobserver.com/feed/"
   },
@@ -178,6 +178,11 @@
    "id": "wsj",
    "items": [
     {
+     "t": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+     "link": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2",
+     "at": "2027-01-01T10:30:00Z"
+    },
+    {
      "t": "How the Global Economy Powered Right Through a Historic Oil Shock",
      "link": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b",
      "at": "2027-01-01T02:00:00Z"
@@ -201,16 +206,11 @@
      "t": "Energy & Utilities Roundup: Market Talk",
      "link": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9",
      "at": "2026-12-31T21:56:00Z"
-    },
-    {
-     "t": "Tech, Media & Telecom Roundup: Market Talk",
-     "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-e7ef4ce0",
-     "at": "2026-12-31T21:54:00Z"
     }
    ],
    "name": "WSJ Markets",
    "note": "Dow Jones public feed; added source",
-   "pulledAt": "2027-01-01T07:39:56Z",
+   "pulledAt": "2027-01-02T07:11:41Z",
    "status": "live",
    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
   },
@@ -251,7 +251,7 @@
    ],
    "name": "Federal Reserve: monetary policy",
    "note": "Official Federal Reserve feed",
-   "pulledAt": "2027-01-01T07:39:56Z",
+   "pulledAt": "2027-01-02T07:11:41Z",
    "status": "live",
    "url": "https://www.federalreserve.gov/feeds/press_monetary.xml"
   },
@@ -291,5 +291,5 @@
    "status": "off"
   }
  ],
- "pulledAt": "2027-01-01T07:39:56Z"
+ "pulledAt": "2027-01-02T07:11:41Z"
 }
